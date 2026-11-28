@@ -1109,6 +1109,138 @@
 					]
 				}
 			]
+		},
+		{
+			"name": "Umbraquin Vigil Lantern",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"weight": 2,
+			"entries": [
+				"A squat hooded lantern of blackened iron, its glass etched with Spirit Court warding script. The flame inside burns a steady, cold white and never flickers, even in a gale. Umbraquin villages keep one burning on every doorstep through the night.",
+				"As a bonus action, you can open or close the lantern's hood. While open, it sheds bright light in a 30-foot radius and dim light for an additional 30 feet. This light can't be dimmed or extinguished by nonmagical means, and magical darkness created by a spell of 3rd level or lower can't overlap its bright light.",
+				{
+					"type": "entries",
+					"name": "Unwavering Flame",
+					"entries": [
+						"A creature in the lantern's bright light can't benefit from any trait that requires it to be in dim light or darkness, such as a {@creature Vorak|TinyMagus|vorak}'s Shadowstep, Shadow Camouflage, Shadow Drag, or Darkness Retreat."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Flare (1/Dawn)",
+					"entries": [
+						"As an action, you can make the flame flare. Each creature of your choice within 30 feet of the lantern must succeed on a {@dc 13} Constitution saving throw or be {@condition blinded} until the end of its next turn. Creatures with darkvision have disadvantage on this save. The lantern then sheds only dim light until the next dawn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ironsong Chime",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"weight": 1,
+			"entries": [
+				"A cluster of five cold-forged iron rods strung on braided horsehair, each stamped with the name of someone a Vorak took. When struck, it rings with a thin, sour note that sets teeth on edge and lingers far longer than it should.",
+				{
+					"type": "entries",
+					"name": "Ward Note",
+					"entries": [
+						"As an action, you can strike the chime. Until the start of your next turn, each {@creature Vorak|TinyMagus|vorak} within 30 feet of you that can hear it must succeed on a {@dc 14} Wisdom saving throw or be unable to willingly move closer to you. The chime has 3 charges and regains {@dice 1d3} expended charges daily at dawn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hung Ward",
+					"entries": [
+						"You can spend 1 minute hanging the chime from a fixed point. While it hangs undisturbed, the wind keeps it ringing softly, and a Vorak can't take a long rest or use Soul Sensitivity within 60 feet of it. Hanging it this way doesn't expend charges."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mantle of the Lightless Pelt",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"weight": 4,
+			"entries": [
+				"A long cloak cut from the hide of a Den-Keeper. The fur doesn't reflect light; it drinks it, so the wearer's outline seems to blur at the edges. It always casts a shadow, even in total darkness, and it is faintly, uncomfortably warm.",
+				"While wearing this cloak, you have advantage on Dexterity ({@skill Stealth}) checks made in dim light or darkness, and you have resistance to necrotic damage.",
+				{
+					"type": "entries",
+					"name": "Darkness Retreat",
+					"entries": [
+						"When you take damage while in dim light or darkness, you can use your reaction to move up to half your speed without provoking opportunity attacks. This movement must end in dim light or darkness. You can use this property a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Lingering Hunger",
+					"entries": [
+						"The pelt remembers what it was. While attuned to it, you can smell fear: you know when a {@condition frightened} creature is within 30 feet of you, though not its exact location. Each time you finish a long rest, roll a {@dice d20}. On a 1, you dream of the den, and you don't regain any spent Hit Dice from that rest."
+					]
+				}
+			]
+		},
+		{
+			"name": "Den-Keeper's Soulstone",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"weight": 0.5,
+			"entries": [
+				"A smooth, fist-sized stone of grey glass found in the heart of a Den-Keeper's lair, where the consumed souls pooled. Faint lights drift inside it like embers in smoke. Holding it, you can almost hear voices thanking you.",
+				"The stone has 3 charges and regains all expended charges at dawn.",
+				{
+					"type": "entries",
+					"name": "Borrowed Resolve",
+					"entries": [
+						"When you or a creature you can see within 30 feet of you fails a saving throw against being {@condition frightened}, you can use your reaction and expend 1 charge to let it reroll the save. It must use the new roll."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Gift of the Freed",
+					"entries": [
+						"As an action, you can expend 2 charges to touch a creature and end one effect reducing its hit point maximum. The creature also regains {@dice 3d8} hit points."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Release",
+					"entries": [
+						"When the last charge is expended, roll a {@dice d20}. On a 1, the final soul inside passes on and the stone becomes ordinary glass."
+					]
+				}
+			]
+		},
+		{
+			"name": "Beaconshard",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"reqAttune": true,
+			"wondrous": true,
+			"weight": 0.5,
+			"entries": [
+				"A sliver of crystal that fell from the sky the night the tower's beacon fired. It still holds a trace of that blast and glows when danger is near, like an ember fanned by breath.",
+				"While attuned to the shard, you can't be surprised by a creature that is within 60 feet of you and can sense souls or smell fear. When such a creature comes within 60 feet of you, the shard glows dim blue for 1 round.",
+				{
+					"type": "entries",
+					"name": "Echo of the Beacon (1/Dawn)",
+					"entries": [
+						"As an action, you can crush the shard's light outward. Each creature of your choice in a 20-foot-radius sphere centered on a point you can see within 60 feet must make a {@dc 14} Dexterity saving throw, taking {@damage 4d8} radiant damage on a failed save, or half as much on a successful one. Magical darkness in the area is dispelled."
+					]
+				}
+			]
 		}
 	],
 	"foundryItem": [
@@ -3134,6 +3266,123 @@
 			"senseTags": [
 				"D"
 			]
+		},
+		{
+			"name": "Hollowed",
+			"source": "TinyMagus",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 12
+				}
+			],
+			"hp": {
+				"average": 52,
+				"formula": "8d8+16"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 14,
+			"con": 15,
+			"int": 5,
+			"wis": 10,
+			"cha": 5,
+			"save": {
+				"wis": "+2"
+			},
+			"immune": [
+				"necrotic",
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"poisoned"
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 10,
+			"languages": [
+				"understands the languages it knew in life but can't speak"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Tasted Soul",
+					"entries": [
+						"The Hollowed is the remains of a creature whose soul was only partly consumed by a {@creature Vorak|TinyMagus|vorak}. If a Vorak can see it, the Hollowed has advantage on attack rolls."
+					]
+				},
+				{
+					"name": "Lingering Self",
+					"entries": [
+						"A creature can use its action to call the Hollowed by its living name. The Hollowed must succeed on a {@dc 13} Wisdom saving throw or be {@condition stunned} until the end of its next turn as it remembers what it was."
+					]
+				},
+				{
+					"name": "Mercy Release",
+					"entries": [
+						"If the Hollowed is reduced to 0 hit points by radiant damage, or while a {@spell protection from evil and good} or similar effect is on it, its remaining soul passes on peacefully. Otherwise, the soul fragment flees to the nearest Vorak within 300 feet, which regains 10 hit points."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The Hollowed makes two Grasping Claw attacks."
+					]
+				},
+				{
+					"name": "Grasping Claw",
+					"entries": [
+						"{@atk mw} {@hit +5} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6+3}) slashing damage plus 5 ({@damage 2d4}) necrotic damage. If both claws hit the same Medium or smaller target, it is {@condition grappled} (escape DC 13)."
+					]
+				},
+				{
+					"name": "Empty Wail {@recharge 5}",
+					"entries": [
+						"The Hollowed lets out a hollow, voiceless scream. Each creature within 20 feet that can hear it must succeed on a {@dc 12} Wisdom saving throw or be {@condition frightened} until the end of its next turn."
+					]
+				}
+			],
+			"environment": [
+				"underdark"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"S",
+				"N"
+			],
+			"conditionInflict": [
+				"grappled",
+				"frightened"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"senseTags": [
+				"D"
+			],
+			"fluff": {
+				"entries": [
+					"Not every Vorak victim dies. Some escape the den, or are left half-eaten when the beast is sated, and walk home with most of their soul gone. Within a few days they stop eating, then stop speaking. Then, one night, they walk back to the den.",
+					"Hollowed still wear the clothes they were taken in and still answer, sometimes, to their names. Umbraquin folk call them \"the tasted\" and burn lanterns on their graves so they don't wander."
+				]
+			}
 		}
 	],
 	"race": [
