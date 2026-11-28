@@ -197,6 +197,13 @@ The consumed souls burst free in a silent rush, **Garrow's** among them. He can 
 | **Ironsong Chime** | Uncommon | Gift from Maren |
 | **Mantle of the Lightless Pelt** | Rare (attunement) | Den-Keeper's hide, given to the tanner |
 | **Den-Keeper's Soulstone** | Rare (attunement) | Den heart, under the bone nest |
+| **Soulrend Fang** | Rare dagger, +1 (attunement) | Pried from the Den-Keeper's jaw. Good for a rogue or any light-weapon user. |
+| **Treads of the Long Hunt** | Rare (attunement) | Made from the cubs' paw-pads. Give it to the tanner with the hide, or find it pre-made on a dead Spirit Knight. |
+| **Paleglass Lenses** | Uncommon (attunement) | Made from the Den-Keeper's eyes. An alchemist or Ysolde can make them in 1 day. |
+| **Oathward of the Last Spirit Knight** | Rare shield, +1 (attunement) | On the long-dead Spirit Knight, Seren Ashvale, in the bones. Good for a tank or paladin. |
+| **Rosary of the Counted** | Uncommon (attunement) | In the bone nest, made by the captives. *Tibb gives it to the party himself.* |
+
+> **Too much?** That's 7 homebrew items from the den. For a smaller haul, hand out 3–4 now, and let the tanner or alchemist finish the others over the next few days in town.
 | **Hollowed** (CR 3) | Monster | Encounter D and the boss |
 | **Feral Goblin** (CR 1/2) | Monster | Encounter C |
 
