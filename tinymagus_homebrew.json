@@ -3383,6 +3383,130 @@
 					"Hollowed still wear the clothes they were taken in and still answer, sometimes, to their names. Umbraquin folk call them \"the tasted\" and burn lanterns on their graves so they don't wander."
 				]
 			}
+		},
+		{
+			"name": "Feral Goblin",
+			"source": "TinyMagus",
+			"page": 0,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"goblinoid"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"hide scraps"
+					]
+				}
+			],
+			"hp": {
+				"average": 18,
+				"formula": "4d6+4"
+			},
+			"speed": {
+				"walk": 35,
+				"climb": 20
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 12,
+			"int": 8,
+			"wis": 9,
+			"cha": 6,
+			"skill": {
+				"stealth": "+6",
+				"survival": "+1"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 9,
+			"languages": [
+				"Common",
+				"Goblin"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Starving Frenzy",
+					"entries": [
+						"While it has half its hit points or fewer, the goblin has advantage on melee attack rolls, and attack rolls against it have advantage."
+					]
+				},
+				{
+					"name": "Light-Shy",
+					"entries": [
+						"While in bright light, the goblin has disadvantage on attack rolls. If a light source suddenly becomes bright light within 30 feet of it (such as a flare), it must succeed on a {@dc 11} Wisdom saving throw or become {@condition frightened} of the source until the end of its next turn."
+					]
+				},
+				{
+					"name": "Snatch",
+					"entries": [
+						"When the goblin hits a creature with a melee attack, it can attempt to steal one unsecured item (a pouch, a ration pack, a potion on a belt) instead of dealing damage. The target must succeed on a {@dc 12} Dexterity saving throw or lose the item."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The goblin makes one Bite attack and one Jagged Blade attack."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit +4} to hit, reach 5 ft., one target. {@h}4 ({@damage 1d4+2}) piercing damage."
+					]
+				},
+				{
+					"name": "Jagged Blade",
+					"entries": [
+						"{@atk mw} {@hit +4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6+2}) slashing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Nimble Escape",
+					"entries": [
+						"The goblin takes the {@action Disengage} or {@action Hide} action."
+					]
+				}
+			],
+			"environment": [
+				"forest",
+				"hill",
+				"underdark"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"senseTags": [
+				"D"
+			],
+			"fluff": {
+				"entries": [
+					"When a Vorak Den-Keeper wakes beside a goblin warren, the goblins don't last long. The ones who escape are driven out into the open, starving, sleepless and terrified of the dark they once called home. A few weeks of that strips away what little order the tribe had. What's left fights like cornered animals, steals anything that looks edible and flinches at every shadow."
+				]
+			}
 		}
 	],
 	"race": [
