@@ -1,0 +1,762 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "TinyMagus",
+				"abbreviation": "TinyMagus",
+				"full": "TinyMagus",
+				"url": "",
+				"authors": [
+					"Tiny Dragon"
+				],
+				"convertedBy": [
+					"Tiny Dragon"
+				],
+				"version": "1.0.0",
+				"color": "c9a227"
+			}
+		],
+		"dateAdded": 1764288000,
+		"dateLastModified": 1764288000
+	},
+	"item": [
+		{
+			"name": "Umbraquin Vigil Lantern",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"weight": 2,
+			"entries": [
+				"A squat hooded lantern of blackened iron, its glass etched with Spirit Court warding script. The flame inside burns a steady, cold white and never flickers, even in a gale. Umbraquin villages keep one burning on every doorstep through the night.",
+				"As a bonus action, you can open or close the lantern's hood. While open, it sheds bright light in a 30-foot radius and dim light for an additional 30 feet. This light can't be dimmed or extinguished by nonmagical means, and magical darkness created by a spell of 3rd level or lower can't overlap its bright light.",
+				{
+					"type": "entries",
+					"name": "Unwavering Flame",
+					"entries": [
+						"A creature in the lantern's bright light can't benefit from any trait that requires it to be in dim light or darkness, such as a {@creature Vorak|TinyMagus|vorak}'s Shadowstep, Shadow Camouflage, Shadow Drag, or Darkness Retreat."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Flare (1/Dawn)",
+					"entries": [
+						"As an action, you can make the flame flare. Each creature of your choice within 30 feet of the lantern must succeed on a {@dc 13} Constitution saving throw or be {@condition blinded} until the end of its next turn. Creatures with darkvision have disadvantage on this save. The lantern then sheds only dim light until the next dawn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ironsong Chime",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"weight": 1,
+			"entries": [
+				"A cluster of five cold-forged iron rods strung on braided horsehair, each stamped with the name of someone a Vorak took. When struck, it rings with a thin, sour note that sets teeth on edge and lingers far longer than it should.",
+				{
+					"type": "entries",
+					"name": "Ward Note",
+					"entries": [
+						"As an action, you can strike the chime. Until the start of your next turn, each {@creature Vorak|TinyMagus|vorak} within 30 feet of you that can hear it must succeed on a {@dc 14} Wisdom saving throw or be unable to willingly move closer to you. The chime has 3 charges and regains {@dice 1d3} expended charges daily at dawn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hung Ward",
+					"entries": [
+						"You can spend 1 minute hanging the chime from a fixed point. While it hangs undisturbed, the wind keeps it ringing softly, and a Vorak can't take a long rest or use Soul Sensitivity within 60 feet of it. Hanging it this way doesn't expend charges."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mantle of the Lightless Pelt",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"weight": 4,
+			"entries": [
+				"A long cloak cut from the hide of a Den-Keeper. The fur doesn't reflect light; it drinks it, so the wearer's outline seems to blur at the edges. It always casts a shadow, even in total darkness, and it is faintly, uncomfortably warm.",
+				"While wearing this cloak, you have advantage on Dexterity ({@skill Stealth}) checks made in dim light or darkness, and you have resistance to necrotic damage.",
+				{
+					"type": "entries",
+					"name": "Darkness Retreat",
+					"entries": [
+						"When you take damage while in dim light or darkness, you can use your reaction to move up to half your speed without provoking opportunity attacks. This movement must end in dim light or darkness. You can use this property a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Lingering Hunger",
+					"entries": [
+						"The pelt remembers what it was. While attuned to it, you can smell fear: you know when a {@condition frightened} creature is within 30 feet of you, though not its exact location. Each time you finish a long rest, roll a {@dice d20}. On a 1, you dream of the den, and you don't regain any spent Hit Dice from that rest."
+					]
+				}
+			]
+		},
+		{
+			"name": "Den-Keeper's Soulstone",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"weight": 0.5,
+			"entries": [
+				"A smooth, fist-sized stone of grey glass found in the heart of a Den-Keeper's lair, where the consumed souls pooled. Faint lights drift inside it like embers in smoke. Holding it, you can almost hear voices thanking you.",
+				"The stone has 3 charges and regains all expended charges at dawn.",
+				{
+					"type": "entries",
+					"name": "Borrowed Resolve",
+					"entries": [
+						"When you or a creature you can see within 30 feet of you fails a saving throw against being {@condition frightened}, you can use your reaction and expend 1 charge to let it reroll the save. It must use the new roll."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Gift of the Freed",
+					"entries": [
+						"As an action, you can expend 2 charges to touch a creature and end one effect reducing its hit point maximum. The creature also regains {@dice 3d8} hit points."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Release",
+					"entries": [
+						"When the last charge is expended, roll a {@dice d20}. On a 1, the final soul inside passes on and the stone becomes ordinary glass."
+					]
+				}
+			]
+		},
+		{
+			"name": "Beaconshard",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"reqAttune": true,
+			"wondrous": true,
+			"weight": 0.5,
+			"entries": [
+				"A sliver of crystal that fell from the sky the night the tower's beacon fired. It still holds a trace of that blast and glows when danger is near, like an ember fanned by breath.",
+				"While attuned to the shard, you can't be surprised by a creature that is within 60 feet of you and can sense souls or smell fear. When such a creature comes within 60 feet of you, the shard glows dim blue for 1 round.",
+				{
+					"type": "entries",
+					"name": "Echo of the Beacon (1/Dawn)",
+					"entries": [
+						"As an action, you can crush the shard's light outward. Each creature of your choice in a 20-foot-radius sphere centered on a point you can see within 60 feet must make a {@dc 14} Dexterity saving throw, taking {@damage 4d8} radiant damage on a failed save, or half as much on a successful one. Magical darkness in the area is dispelled."
+					]
+				}
+			]
+		},
+		{
+			"name": "Soulrend Fang",
+			"source": "TinyMagus",
+			"page": 0,
+			"baseItem": "dagger|PHB",
+			"type": "M",
+			"rarity": "rare",
+			"reqAttune": true,
+			"weight": 1,
+			"weaponCategory": "simple",
+			"property": [
+				"F",
+				"L",
+				"T"
+			],
+			"range": "20/60",
+			"dmg1": "1d4",
+			"dmgType": "P",
+			"bonusWeapon": "+1",
+			"weapon": true,
+			"dagger": true,
+			"entries": [
+				"A curved canine tooth as long as a forearm, pried from the jaw of a Den-Keeper and bound to a grip of black-dyed leather. Its point is still faintly cold, and it hums when held near a frightened creature.",
+				"You gain a +1 bonus to attack and damage rolls made with this magic weapon.",
+				{
+					"type": "entries",
+					"name": "Taste of Fear",
+					"entries": [
+						"You have advantage on attack rolls with this weapon against {@condition frightened} creatures. When you hit a frightened creature with it, the target takes an extra {@damage 2d6} necrotic damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Soul Sip (1/Short Rest)",
+					"entries": [
+						"When you deal necrotic damage with this weapon, you can regain hit points equal to the necrotic damage dealt."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hunter's Gaze (1/Dawn)",
+					"entries": [
+						"As a bonus action, you can fix your gaze on one creature you can see within 30 feet. It must succeed on a {@dc 14} Wisdom saving throw or be {@condition frightened} of you until the end of your next turn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Treads of the Long Hunt",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"weight": 1,
+			"entries": [
+				"Soft boots stitched from the paw-pads of Vorak cubs, soled with something that makes no sound at all. Footprints left by the wearer fade into shadow within moments.",
+				"While you wear these boots, your footsteps make no sound, and you leave no tracks in dim light or darkness.",
+				{
+					"type": "entries",
+					"name": "Shadowstep",
+					"entries": [
+						"While you are in dim light or darkness, your walking speed increases by 15 feet, and you can move through the space of a hostile creature as if it were difficult terrain."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Slip the Light (Proficiency Bonus/Long Rest)",
+					"entries": [
+						"When a creature you can see makes an opportunity attack against you, you can use your reaction to impose disadvantage on the attack roll as your outline melts into your own shadow."
+					]
+				}
+			]
+		},
+		{
+			"name": "Paleglass Lenses",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"A pair of round lenses ground from the milky, pupil-less eyes of a Vorak and set in wire frames. Through them, the world is grey and colorless, except for the faint glow of living things.",
+				"While wearing these lenses, you have darkvision out to 60 feet. If you already have darkvision, its range increases by 60 feet.",
+				{
+					"type": "entries",
+					"name": "Soul Sight (1/Dawn)",
+					"entries": [
+						"As a bonus action, you can see the glow of souls for 10 minutes. For the duration, you know the location of every living creature within 30 feet of you, even behind total cover, and you can tell whether each one is {@condition frightened}, {@condition charmed}, or possessed. Undead and constructs appear as dark voids."
+					]
+				}
+			]
+		},
+		{
+			"name": "Oathward of the Last Spirit Knight",
+			"source": "TinyMagus",
+			"page": 0,
+			"baseItem": "shield|PHB",
+			"type": "S",
+			"rarity": "rare",
+			"reqAttune": true,
+			"weight": 6,
+			"ac": 2,
+			"bonusAc": "+1",
+			"entries": [
+				"A tall iron kite shield, its Spirit Court sigil worn almost smooth, found still strapped to the arm of a knight who died in the den long ago. Her name, Seren Ashvale, is scratched into the inside rim beside a tally of thirteen marks. There is room for more.",
+				"While holding this shield, you have a +1 bonus to AC. This bonus is in addition to the shield's normal bonus to AC.",
+				{
+					"type": "entries",
+					"name": "Unbowed",
+					"entries": [
+						"While holding the shield, you have advantage on saving throws against being {@condition frightened}, and allies within 10 feet of you have a +2 bonus to those saves."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Knight's Pull",
+					"entries": [
+						"When an ally you can see within 10 feet of you becomes {@condition grappled} or is moved against its will, you can use your reaction to make a Strength ({@skill Athletics}) check contested by the grappler's or mover's Strength check. On a success, the grapple ends or the movement stops, and you can pull the ally into an unoccupied space within 5 feet of you."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "The Tally",
+					"entries": [
+						"Each time you reduce a Vorak or an undead to 0 hit points while holding the shield, a new mark scratches itself into the rim. When the tally reaches twenty, the shield's bonus to AC increases to +2."
+					]
+				}
+			]
+		},
+		{
+			"name": "Rosary of the Counted",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "uncommon",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"A loop of small, smooth bone beads found in the Den-Keeper's nest, each one carved with a name in a dozen different hands. The victims who were held in the den made it together in the dark, counting each other so no one would be forgotten.",
+				"The rosary has 3 charges and regains {@dice 1d3} expended charges daily at dawn.",
+				{
+					"type": "entries",
+					"name": "Not Forgotten",
+					"entries": [
+						"When a creature you can see within 30 feet of you is reduced to 0 hit points but not killed outright, you can use your reaction and expend 1 charge to have it drop to 1 hit point instead."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Count Them Home",
+					"entries": [
+						"As an action, you can expend 1 charge and speak the name of a creature that died within the last minute. For 1 minute, its soul can't be captured, consumed, or held by any effect, and it can't rise as undead. If a Vorak's Soul Drain would consume its soul, the soul is instead held safely in the rosary until it is raised or released."
+					]
+				}
+			]
+		},
+		{
+			"name": "Hollowbone Lyre",
+			"source": "TinyMagus",
+			"page": 0,
+			"type": "INS",
+			"rarity": "rare",
+			"reqAttune": "by a bard",
+			"weight": 2,
+			"bonusSpellAttack": "+1",
+			"bonusSpellSaveDc": "+1",
+			"entries": [
+				"A small lyre carved from a single pale bone taken from the Den-Keeper's nest. Its strings were spun from the hair of the people it held. When it's played, there are always a few voices too many in the harmony: soft, grateful voices that sound almost like singing along.",
+				"While holding this lyre, you gain a +1 bonus to spell attack rolls and to the saving throw DCs of your bard spells. You can use it as a spellcasting focus for your bard spells.",
+				{
+					"type": "entries",
+					"name": "Chorus of the Freed",
+					"entries": [
+						"As a bonus action, you can play a few notes and expend one use of Bardic Inspiration. Each creature of your choice within 30 feet of you that can hear the lyre is no longer {@condition frightened}, and it gains temporary hit points equal to one roll of your Bardic Inspiration die + your Charisma modifier. This counts as healing for any feature that triggers when a creature receives healing."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "The Audience Remains (1/Dawn)",
+					"entries": [
+						"As an action, you can play the song the captives sang in the dark to cast {@spell spirit guardians} (no spell slot required), using your bard spell save DC. The spirits appear as translucent townsfolk, singing; their damage is radiant. While the spell lasts, you and allies within the spell's area have advantage on saving throws against being {@condition frightened}."
+					]
+				},
+				{
+					"type": "inset",
+					"name": "College of the Celestial Lyre",
+					"entries": [
+						"If you belong to this college, Chorus of the Freed triggers your Divine Audience Charisma bonus and Celestial Attention's extra {@dice 1d4} on every creature it affects."
+					]
+				}
+			],
+			"attachedSpells": [
+				"spirit guardians"
+			]
+		},
+		{
+			"name": "Orb of Swallowed Light",
+			"source": "TinyMagus",
+			"page": 0,
+			"type": "SCF",
+			"scfType": "arcane",
+			"rarity": "rare",
+			"reqAttune": "by a wizard",
+			"weight": 3,
+			"entries": [
+				"A sphere of dull, milky glass the size of a fist, cut from the Den-Keeper's eye after its death. It has no pupil and no reflection. Light that falls on it doesn't bounce off. It sinks in, and stays.",
+				"You can use the orb as an arcane focus. While holding it, you can see normally through magical darkness out to 30 feet.",
+				{
+					"type": "entries",
+					"name": "Devour Spell (1/Dawn)",
+					"entries": [
+						"You can use the orb to cast {@spell counterspell} at 3rd level without expending a spell slot. If the target spell is countered, the orb devours it: you regain one expended spell slot of a level no higher than half the countered spell's level (rounded up, minimum 1st)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stored Hunger",
+					"entries": [
+						"The orb holds a little of everything it has eaten. As a bonus action, you can release it. The next spell you cast before the end of your turn that deals damage deals an extra {@damage 2d8} necrotic damage to one target. Once used, this property can't be used again until you finish a short or long rest."
+					]
+				},
+				{
+					"type": "inset",
+					"name": "School of the Artillery Witch",
+					"entries": [
+						"If you have the Ballistic Ward feature, when the orb devours a spell, your ward also regains hit points equal to twice your wizard level."
+					]
+				}
+			],
+			"attachedSpells": [
+				"counterspell"
+			]
+		},
+		{
+			"name": "Jaw of the Den-Keeper",
+			"source": "TinyMagus",
+			"page": 0,
+			"baseItem": "greataxe|PHB",
+			"type": "M",
+			"rarity": "rare",
+			"reqAttune": true,
+			"weight": 7,
+			"weaponCategory": "martial",
+			"property": [
+				"H",
+				"2H"
+			],
+			"dmg1": "1d12",
+			"dmgType": "S",
+			"bonusWeapon": "+1",
+			"weapon": true,
+			"axe": true,
+			"entries": [
+				"The Den-Keeper's lower jaw, split and lashed to a haft of black ironwood, its teeth left in place along the edge. It feels heavier when you're angry. It feels hungry when you're afraid, and so you aren't, not while you hold it.",
+				"You gain a +1 bonus to attack and damage rolls made with this magic weapon. On a critical hit, the target must succeed on a {@dc 15} Strength saving throw or be knocked {@condition prone}.",
+				{
+					"type": "entries",
+					"name": "Fearless",
+					"entries": [
+						"While you hold this weapon and are raging, you can't be {@condition frightened}, and if you were frightened when you started raging, the effect ends."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Shake Loose",
+					"entries": [
+						"While raging, you can use a bonus action to automatically escape a grapple, and you can't be moved against your will by a creature's Shadow Drag or similar dragging effect."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Den Howl (1/Dawn)",
+					"entries": [
+						"When you enter your rage, you can let out a howl the Den-Keeper would recognize. Each creature of your choice within 30 feet of you that can hear you must succeed on a {@dc 15} Wisdom saving throw or be {@condition frightened} of you for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Creatures immune to being frightened are instead unable to take reactions until the start of your next turn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Trophy Hunger",
+					"entries": [
+						"When you reduce a creature to 0 hit points with this weapon while raging, you gain temporary hit points equal to {@dice 1d10} + your Constitution modifier."
+					]
+				}
+			]
+		},
+		{
+			"name": "Reliquary of Unfinished Souls",
+			"source": "TinyMagus",
+			"page": 0,
+			"rarity": "rare",
+			"reqAttune": "by a warlock",
+			"wondrous": true,
+			"weight": 1,
+			"bonusSpellAttack": "+1",
+			"bonusSpellSaveDc": "+1",
+			"entries": [
+				"A thumb-sized iron cage on a chain, found in the Den-Keeper's nest. Inside drift a few grey motes, soul-scraps too small and too broken to pass on when the beast died. They whisper constantly, and your patron is very interested in what they have to say.",
+				"While holding or wearing this reliquary, you gain a +1 bonus to spell attack rolls and to the saving throw DCs of your warlock spells. You can use it as a spellcasting focus for your warlock spells.",
+				{
+					"type": "entries",
+					"name": "Feast of the Unfinished (1/Long Rest)",
+					"entries": [
+						"When a creature you have cursed (with {@spell hex}, Hexblade's Curse, or a similar curse) dies within 60 feet of you, a scrap of its soul is pulled into the reliquary, and you regain one expended warlock spell slot."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Whispers of the Eaten (1/Dawn)",
+					"entries": [
+						"As an action, you can open the reliquary to cast {@spell fear} (save DC equals your warlock spell save DC) without expending a spell slot. The whispers of the den's victims fill the cone, each telling the targets exactly how they died."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Unwanted Company",
+					"entries": [
+						"The scraps want to be finished. Whenever you finish a long rest, roll a {@dice d20}. On a 1, one of them has spoken to your patron in the night, and the DM decides what your patron now knows or wants."
+					]
+				}
+			],
+			"attachedSpells": [
+				"fear"
+			]
+		},
+		{
+			"name": "Duskhide Plate",
+			"source": "TinyMagus",
+			"page": 0,
+			"baseItem": "plate armor|PHB",
+			"type": "HA",
+			"rarity": "rare",
+			"reqAttune": true,
+			"weight": 55,
+			"ac": 18,
+			"strength": "15",
+			"stealth": true,
+			"bonusAc": "+1",
+			"entries": [
+				"Steel plate with Den-Keeper hide stretched over every surface and stitched tight at the seams. The fur drinks lantern light, so the wearer seems to stand in their own patch of dusk. A skilled armorer can make it as any medium or heavy armor instead of plate.",
+				"You have a +1 bonus to AC while wearing this armor.",
+				{
+					"type": "entries",
+					"name": "Unbroken",
+					"entries": [
+						"While wearing this armor, you have advantage on saving throws against being knocked {@condition prone} and on ability checks made to escape a grapple."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hunter's Surge",
+					"entries": [
+						"When you use Action Surge, your speed increases by 20 feet until the end of your turn, and your movement doesn't provoke opportunity attacks during that turn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Steady Breath",
+					"entries": [
+						"When you use Second Wind, you also end the {@condition frightened} and {@condition charmed} conditions on yourself."
+					]
+				}
+			]
+		}
+	],
+	"monster": [
+		{
+			"name": "Hollowed",
+			"source": "TinyMagus",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 12
+				}
+			],
+			"hp": {
+				"average": 52,
+				"formula": "8d8+16"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 14,
+			"con": 15,
+			"int": 5,
+			"wis": 10,
+			"cha": 5,
+			"save": {
+				"wis": "+2"
+			},
+			"immune": [
+				"necrotic",
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"poisoned"
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 10,
+			"languages": [
+				"understands the languages it knew in life but can't speak"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Tasted Soul",
+					"entries": [
+						"The Hollowed is the remains of a creature whose soul was only partly consumed by a {@creature Vorak|TinyMagus|vorak}. If a Vorak can see it, the Hollowed has advantage on attack rolls."
+					]
+				},
+				{
+					"name": "Lingering Self",
+					"entries": [
+						"A creature can use its action to call the Hollowed by its living name. The Hollowed must succeed on a {@dc 13} Wisdom saving throw or be {@condition stunned} until the end of its next turn as it remembers what it was."
+					]
+				},
+				{
+					"name": "Mercy Release",
+					"entries": [
+						"If the Hollowed is reduced to 0 hit points by radiant damage, or while a {@spell protection from evil and good} or similar effect is on it, its remaining soul passes on peacefully. Otherwise, the soul fragment flees to the nearest Vorak within 300 feet, which regains 10 hit points."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The Hollowed makes two Grasping Claw attacks."
+					]
+				},
+				{
+					"name": "Grasping Claw",
+					"entries": [
+						"{@atk mw} {@hit +5} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6+3}) slashing damage plus 5 ({@damage 2d4}) necrotic damage. If both claws hit the same Medium or smaller target, it is {@condition grappled} (escape DC 13)."
+					]
+				},
+				{
+					"name": "Empty Wail {@recharge 5}",
+					"entries": [
+						"The Hollowed lets out a hollow, voiceless scream. Each creature within 20 feet that can hear it must succeed on a {@dc 12} Wisdom saving throw or be {@condition frightened} until the end of its next turn."
+					]
+				}
+			],
+			"environment": [
+				"underdark"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"S",
+				"N"
+			],
+			"conditionInflict": [
+				"grappled",
+				"frightened"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"senseTags": [
+				"D"
+			],
+			"fluff": {
+				"entries": [
+					"Not every Vorak victim dies. Some escape the den, or are left half-eaten when the beast is sated, and walk home with most of their soul gone. Within a few days they stop eating, then stop speaking. Then, one night, they walk back to the den.",
+					"Hollowed still wear the clothes they were taken in and still answer, sometimes, to their names. Umbraquin folk call them \"the tasted\" and burn lanterns on their graves so they don't wander."
+				]
+			}
+		},
+		{
+			"name": "Feral Goblin",
+			"source": "TinyMagus",
+			"page": 0,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"goblinoid"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"hide scraps"
+					]
+				}
+			],
+			"hp": {
+				"average": 18,
+				"formula": "4d6+4"
+			},
+			"speed": {
+				"walk": 35,
+				"climb": 20
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 12,
+			"int": 8,
+			"wis": 9,
+			"cha": 6,
+			"skill": {
+				"stealth": "+6",
+				"survival": "+1"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 9,
+			"languages": [
+				"Common",
+				"Goblin"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Starving Frenzy",
+					"entries": [
+						"While it has half its hit points or fewer, the goblin has advantage on melee attack rolls, and attack rolls against it have advantage."
+					]
+				},
+				{
+					"name": "Light-Shy",
+					"entries": [
+						"While in bright light, the goblin has disadvantage on attack rolls. If a light source suddenly becomes bright light within 30 feet of it (such as a flare), it must succeed on a {@dc 11} Wisdom saving throw or become {@condition frightened} of the source until the end of its next turn."
+					]
+				},
+				{
+					"name": "Snatch",
+					"entries": [
+						"When the goblin hits a creature with a melee attack, it can attempt to steal one unsecured item (a pouch, a ration pack, a potion on a belt) instead of dealing damage. The target must succeed on a {@dc 12} Dexterity saving throw or lose the item."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The goblin makes one Bite attack and one Jagged Blade attack."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit +4} to hit, reach 5 ft., one target. {@h}4 ({@damage 1d4+2}) piercing damage."
+					]
+				},
+				{
+					"name": "Jagged Blade",
+					"entries": [
+						"{@atk mw} {@hit +4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6+2}) slashing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Nimble Escape",
+					"entries": [
+						"The goblin takes the {@action Disengage} or {@action Hide} action."
+					]
+				}
+			],
+			"environment": [
+				"forest",
+				"hill",
+				"underdark"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"senseTags": [
+				"D"
+			],
+			"fluff": {
+				"entries": [
+					"When a Vorak Den-Keeper wakes beside a goblin warren, the goblins don't last long. The ones who escape are driven out into the open, starving, sleepless and terrified of the dark they once called home. A few weeks of that strips away what little order the tribe had. What's left fights like cornered animals, steals anything that looks edible and flinches at every shadow."
+				]
+			}
+		}
+	]
+}

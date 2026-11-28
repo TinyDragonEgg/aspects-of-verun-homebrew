@@ -189,7 +189,7 @@ The consumed souls burst free in a silent rush, **Garrow's** among them. He can 
 
 ## Rewards
 
-### New Homebrew (added to `tinymagus_homebrew.json`)
+### New Homebrew (added to `vorak_den_homebrew.json`)
 | Item / Creature | Rarity | Where |
 |---|---|---|
 | **Beaconshard** | Uncommon (attunement) | Encounter A |
@@ -203,7 +203,24 @@ The consumed souls burst free in a silent rush, **Garrow's** among them. He can 
 | **Oathward of the Last Spirit Knight** | Rare shield, +1 (attunement) | On the long-dead Spirit Knight, Seren Ashvale, in the bones. Good for a tank or paladin. |
 | **Rosary of the Counted** | Uncommon (attunement) | In the bone nest, made by the captives. *Tibb gives it to the party himself.* |
 
-> **Too much?** That's 7 homebrew items from the den. For a smaller haul, hand out 3–4 now, and let the tanner or alchemist finish the others over the next few days in town.
+
+#### For specific PCs
+| Item | For | Where |
+|---|---|---|
+| **Hollowbone Lyre** | Bard. Rare +1 focus. Has a bonus for the Celestial Lyre college. | Carved from nest bone and strung with captives' hair. Tibb hums the tune the captives sang. |
+| **Orb of Swallowed Light** | Wizard. Rare arcane focus. Has a bonus for the Artillery Witch's Ballistic Ward. | Cut from the Den-Keeper's eye. Ysolde or a local alchemist can prepare it overnight. |
+| **Jaw of the Den-Keeper** | Barbarian. Rare +1 greataxe. | The Den-Keeper's lower jaw. The tanner or a smith lashes it to a haft in 1–2 days. |
+| **Reliquary of Unfinished Souls** | Warlock. Rare +1 focus. | An iron cage in the nest holding broken soul-scraps. Their patron takes an interest. |
+| **Duskhide Plate** | Fighter. Rare +1 plate, or any medium or heavy armor. | An armorer covers steel with the Den-Keeper's hide in 2–3 days. |
+
+#### Who suits the other den items (party: wizard, barbarian, warlock, fighter, bard)
+- **Soulrend Fang:** the warlock, as a Pact of the Blade weapon or for a Hexblade, or the fighter as an off-hand dagger
+- **Oathward Shield:** the fighter, if they use a sword and board. It also works for a wizard or warlock with shield proficiency.
+- **Mantle of the Lightless Pelt:** the warlock or bard
+- **Rosary of the Counted:** the bard
+- **Treads of the Long Hunt / Paleglass Lenses / Soulstone:** anyone
+
+> **Too much?** That's 10 homebrew items from the den. For a smaller haul, hand out 3–4 now, and let the tanner or alchemist finish the others over the next few days in town.
 | **Hollowed** (CR 3) | Monster | Encounter D and the boss |
 | **Feral Goblin** (CR 1/2) | Monster | Encounter C |
 
